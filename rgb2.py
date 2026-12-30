@@ -1,0 +1,19 @@
+  GNU nano 8.4                                                                                          rgb2.py                                                                                                    
+from tree import RGBXmasTree
+from colorzero import Color
+from time import sleep
+
+tree = RGBXmasTree()
+
+colors = [Color('red'), Color('green'), Color('blue')] # add more if you like
+
+try:
+    while True:
+        for color in colors:
+            tree.color = color
+            sleep(1)
+except KeyboardInterrupt:
+    tree.close()
+    tree.off()
+
+
